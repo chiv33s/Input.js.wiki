@@ -8,15 +8,15 @@ This initializes the Input to its standard functioning and will listen for keybo
 
 Or
 
-`var parameters = {
-    alwaysTrackMovement :  true,
-    removeContextMenu : true,
-    listenForKeyboard : false,
-    listenForMouse : true,
-    eventMode : true,
-}
+`var parameters = {`
+    `alwaysTrackMovement :  true,`
+    `removeContextMenu : true,`
+    `listenForKeyboard : false,`
+    `listenForMouse : true,`
+    `eventMode : true,`
+`}`
 
-Input.initialise(parameters)`
+`Input.initialise(parameters)`
 
 The parameters argument allows you to enable/disable certain aspects
 
