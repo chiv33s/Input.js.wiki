@@ -16,7 +16,7 @@ Or
     `eventMode : true,`
 `}`
 
-`Input.initialise(parameters)`
+`Input.initialize(parameters)`
 
 The parameters argument allows you to enable/disable certain aspects
 
