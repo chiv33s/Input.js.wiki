@@ -20,8 +20,8 @@ Or
 
 The parameters argument allows you to enable/disable certain aspects
 
-* alwaysTrackMovement: Keeps mouse movement events on permanently instead of when clicked
-* removeContextMenu: Stops context menu appearing when right clicking
-* listenForKeyboard: Tells Input.js if you want to listen for keyboard input
-* listenForMouse: Tells Input.js if you want to listen for mouse input
-* eventMode: Tells Input.js if you want the operation to use events or not
+* **alwaysTrackMovement**: Keeps mouse movement events on permanently instead of when clicked
+* **removeContextMenu**: Stops context menu appearing when right clicking
+* **listenForKeyboard**: Tells Input.js if you want to listen for keyboard input
+* **listenForMouse**: Tells Input.js if you want to listen for mouse input
+* **eventMode**: Tells Input.js if you want the operation to use events or not
