@@ -1,3 +1,3 @@
 Welcome to the Input.js wiki!
 
-An all round Input Manager, which includes keyboard, mouse and touch.
+An all round Unity style input manager, which includes keyboard, mouse and touch.
