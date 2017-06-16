@@ -1,0 +1,1 @@
+[[link]] https://github.com/chiv33s/Input.js/wiki
