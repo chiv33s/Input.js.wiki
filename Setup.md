@@ -1,4 +1,4 @@
-Input.js is in the form of a standard JavaScript object to try and replicate the static like functions of unity.
+Input.js is in the form of a standard JavaScript object to try and replicate the static like functionality of unity's input.
 
 **Initializing Input:**
 
