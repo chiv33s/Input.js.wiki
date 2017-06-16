@@ -30,5 +30,5 @@ The parameters argument allows you to enable/disable certain aspects
 
     Input.update();
 
-This update must be placed at the end of the render or game loop
+This update must be placed at the end of the render or game loop  
 It also doesn't need to be used if in event mode.
